@@ -1,0 +1,8 @@
+name: Ollama Local Config
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Phi3 Local
+    provider: ollama
+    model: phi3:mini

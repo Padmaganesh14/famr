@@ -18,7 +18,7 @@ function lerp(a: LatLng, b: LatLng, t: number): LatLng {
   return { lat: a.lat + (b.lat - a.lat) * t, lng: a.lng + (b.lng - a.lng) * t };
 }
 
-const TrackingPage = () => {
+Sconst TrackingPage = () => {
   const navigate = useNavigate();
 
   const origin: LatLng = { lat: 13.0827, lng: 80.2707 };
